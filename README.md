@@ -6,7 +6,7 @@ Save Me is a free self-control app that helps you quit porn and control screen t
 
 ## Download
 
-- **Android:** `SaveMe-Android-v2.1.apk`
+- **Android:** `SaveMe-Android-v2.2.apk`
 - **Windows:** `SaveMe-Windows-v2.zip`
 - Website: https://mjhmbrur-mj.github.io/Save-Me/
 
